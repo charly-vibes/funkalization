@@ -8,6 +8,7 @@
 - funkalization/Artifact/03af30a — 03af30a880ed405002430c646fd2d3251637b799
 - funkalization/Artifact/0c05b80 — 0c05b800ec0dd1bef2399809e11e49fceb42094c
 - funkalization/Artifact/0cdcdfe — 0cdcdfe6802086701074caead088790b840694ed
+- funkalization/Artifact/1a94ac7 — 1a94ac7fbb6c6fb5a798a3834d22b26ff5d13044
 - funkalization/Artifact/1e90168 — 1e901685aea80380d71f86e51a0820c1973a8302
 - funkalization/Artifact/1ff5037 — 1ff503709970bfae62dc0a85efe021ed1cdb5492
 - funkalization/Artifact/208a2f8 — 208a2f86f971d00a2bfc2a43e66071f22725a14e
@@ -31,6 +32,7 @@
 - funkalization/Artifact/9d3ac4c — 9d3ac4c7f146cf6997654ec30e5f09a4f3bd749a
 - funkalization/Artifact/9d8bc13 — 9d8bc13caf8fa5a739bcdc4a5a6500fba43a419a
 - funkalization/Artifact/9e7114e — 9e7114e4b500869163bebb7404d5a1c23329c397
+- funkalization/Artifact/a363f04 — a363f04c18e2fb994761975156507cee9094a3e4
 - funkalization/Artifact/ac1cca2 — ac1cca212cc6d9c386c69bb50d41e860daa9c562
 - funkalization/Artifact/aeee9d4 — aeee9d4c039bba0ada543beb40db1aa388036a38
 - funkalization/Artifact/b2463ce — b2463ce88cc5252b73942df0ef140e4c57b0ebca
@@ -44,11 +46,13 @@
 - funkalization/Artifact/eb0060c — eb0060cbcce4ebc8c8570f5d39d598569b233660
 - funkalization/Artifact/ec136f8 — ec136f844c67cd446dba6997f05290d3420b20cf
 - funkalization/Artifact/ec4b6ff — ec4b6ff3f5cf086104bceed4dd941e34724ceb61
+- funkalization/Artifact/eca5b88 — eca5b88297db5de0abf91bca2297e57e0fd50f9b
 - funkalization/Artifact/f3d26eb — f3d26ebb1de3843bbf5aad286b19bbf69d6a1ef6
+- funkalization/Artifact/ff755f0 — ff755f03e62cf041b23265fef179962d6f45b121
 - funkalization/Artifact/handoffs-2026-10-16-session-end — .wai/projects/funkalization/handoffs/2026-10-16-session-end.md
 - funkalization/Artifact/plans-2026-10-14-tracer-bullet-completion-funkalization-0ps-rem — .wai/projects/funkalization/plans/2026-10-14-tracer-bullet-completion-funkalization-0ps-rem.md
 - funkalization/Artifact/research-2026-10-16-distilled-design-research-and-tracer-decisions — .wai/projects/funkalization/research/2026-10-16-distilled-design-research-and-tracer-decisions.md
 - funkalization/Artifact/research-2026-10-16-validation-2026-10-16-just-ci-passed-19-rust-test — .wai/projects/funkalization/research/2026-10-16-validation-2026-10-16-just-ci-passed-19-rust-test.md
 
-_48 nodes from 67 events._
+_52 nodes from 71 events._
 <!-- kaya:end generated:orientation.research-map -->
