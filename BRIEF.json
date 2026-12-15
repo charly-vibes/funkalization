@@ -1,31 +1,31 @@
 {
   "ok": true,
   "envelope_version": "0.1",
-  "cli_version": "0.1.0",
+  "cli_version": "0.5.0",
   "envelope_kind": "ok",
   "data": {
     "schema_version": "brief.v1",
-    "as_of": "2026-11-27",
-    "generated_at": "2026-11-27T20:36:36.200235936Z",
+    "as_of": "2026-12-15",
+    "generated_at": "2026-12-15T17:06:04.856385053Z",
     "sources": [
       {
         "name": "beads",
         "status": "present",
-        "observed_at": "2026-11-25T17:11:44Z",
+        "observed_at": "2026-12-15T16:59:02Z",
         "staleness": "fresh",
         "detail": null
       },
       {
         "name": "git",
         "status": "present",
-        "observed_at": "2026-11-27T20:36:26Z",
+        "observed_at": "2026-12-15T17:05:08Z",
         "staleness": "fresh",
         "detail": null
       },
       {
         "name": "openspec",
         "status": "present",
-        "observed_at": "2026-10-16T20:16:05.753137701Z",
+        "observed_at": "2026-10-16T20:16:23Z",
         "staleness": "stale",
         "detail": null
       },
@@ -40,7 +40,7 @@
         "name": "curation",
         "status": "present",
         "observed_at": "2026-11-27T20:36:33.094425023Z",
-        "staleness": "fresh",
+        "staleness": "stale",
         "detail": null
       }
     ],
@@ -52,68 +52,12 @@
     "focus": [],
     "in_flight": [
       {
-        "id": "funkalization-034",
-        "title": "Adopt kaya: research record as the single source of truth",
-        "status": "open",
-        "priority": 1,
-        "blocked_by": [],
-        "age_days": 2,
-        "reason": null,
-        "confirmed_at": null
-      },
-      {
-        "id": "funkalization-034.1",
-        "title": "Bootstrap kaya record: inventory, seed, capture recipe, kaya check green locally",
-        "status": "open",
-        "priority": 1,
-        "blocked_by": [],
-        "age_days": 2,
-        "reason": null,
-        "confirmed_at": null
-      },
-      {
-        "id": "funkalization-034.5",
-        "title": "kaya record gates: hooks, CI parity, record-lag",
-        "status": "open",
-        "priority": 1,
-        "blocked_by": [
-          "funkalization-034.1"
-        ],
-        "age_days": 2,
-        "reason": null,
-        "confirmed_at": null
-      },
-      {
-        "id": "funkalization-034.6",
-        "title": "kaya publication: generated dossier in docs + link check",
-        "status": "open",
-        "priority": 1,
-        "blocked_by": [
-          "funkalization-034.5"
-        ],
-        "age_days": 2,
-        "reason": null,
-        "confirmed_at": null
-      },
-      {
-        "id": "funkalization-034.7",
-        "title": "kaya SSOT cutover: versions.ddl.toml pin + duplicate-doc retirement",
-        "status": "open",
-        "priority": 1,
-        "blocked_by": [
-          "funkalization-034.6"
-        ],
-        "age_days": 2,
-        "reason": null,
-        "confirmed_at": null
-      },
-      {
         "id": "funkalization-0ur",
         "title": "Research: Hegel property-based testing plan (antithesis-research)",
         "status": "open",
         "priority": 1,
         "blocked_by": [],
-        "age_days": 11,
+        "age_days": 29,
         "reason": null,
         "confirmed_at": null
       },
@@ -123,7 +67,17 @@
         "status": "open",
         "priority": 1,
         "blocked_by": [],
-        "age_days": 11,
+        "age_days": 29,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "funkalization-62b",
+        "title": "envelope+cli: adopt genesis::envelope and genesis::cli (own Error type stays)",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [],
+        "age_days": 18,
         "reason": null,
         "confirmed_at": null
       },
@@ -135,7 +89,7 @@
         "blocked_by": [
           "funkalization-0ur"
         ],
-        "age_days": 11,
+        "age_days": 29,
         "reason": null,
         "confirmed_at": null
       },
@@ -145,7 +99,17 @@
         "status": "open",
         "priority": 2,
         "blocked_by": [],
-        "age_days": 45,
+        "age_days": 63,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "funkalization-56w",
+        "title": "native .ddl/funkalization/ state lookup (ddl DDL-5e98.3.8)",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [],
+        "age_days": 1,
         "reason": null,
         "confirmed_at": null
       },
@@ -155,48 +119,22 @@
         "status": "open",
         "priority": 2,
         "blocked_by": [],
-        "age_days": 11,
+        "age_days": 29,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "funkalization-rjb",
+        "title": "feedback: adopt genesis::feedback (new feedback subcommand)",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [],
+        "age_days": 18,
         "reason": null,
         "confirmed_at": null
       }
     ],
     "blocked": [
-      {
-        "id": "funkalization-034.5",
-        "title": "kaya record gates: hooks, CI parity, record-lag",
-        "status": "open",
-        "priority": 1,
-        "blocked_by": [
-          "funkalization-034.1"
-        ],
-        "age_days": 2,
-        "reason": null,
-        "confirmed_at": null
-      },
-      {
-        "id": "funkalization-034.6",
-        "title": "kaya publication: generated dossier in docs + link check",
-        "status": "open",
-        "priority": 1,
-        "blocked_by": [
-          "funkalization-034.5"
-        ],
-        "age_days": 2,
-        "reason": null,
-        "confirmed_at": null
-      },
-      {
-        "id": "funkalization-034.7",
-        "title": "kaya SSOT cutover: versions.ddl.toml pin + duplicate-doc retirement",
-        "status": "open",
-        "priority": 1,
-        "blocked_by": [
-          "funkalization-034.6"
-        ],
-        "age_days": 2,
-        "reason": null,
-        "confirmed_at": null
-      },
       {
         "id": "funkalization-v4i",
         "title": "Implement Hegel property tests for funkalization",
@@ -205,39 +143,19 @@
         "blocked_by": [
           "funkalization-0ur"
         ],
-        "age_days": 11,
+        "age_days": 29,
         "reason": null,
         "confirmed_at": null
       }
     ],
     "next": [
       {
-        "id": "funkalization-034",
-        "title": "Adopt kaya: research record as the single source of truth",
-        "status": "open",
-        "priority": 1,
-        "blocked_by": [],
-        "age_days": 2,
-        "reason": null,
-        "confirmed_at": null
-      },
-      {
-        "id": "funkalization-034.1",
-        "title": "Bootstrap kaya record: inventory, seed, capture recipe, kaya check green locally",
-        "status": "open",
-        "priority": 1,
-        "blocked_by": [],
-        "age_days": 2,
-        "reason": null,
-        "confirmed_at": null
-      },
-      {
         "id": "funkalization-0ur",
         "title": "Research: Hegel property-based testing plan (antithesis-research)",
         "status": "open",
         "priority": 1,
         "blocked_by": [],
-        "age_days": 11,
+        "age_days": 29,
         "reason": null,
         "confirmed_at": null
       },
@@ -247,7 +165,17 @@
         "status": "open",
         "priority": 1,
         "blocked_by": [],
-        "age_days": 11,
+        "age_days": 29,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "funkalization-62b",
+        "title": "envelope+cli: adopt genesis::envelope and genesis::cli (own Error type stays)",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [],
+        "age_days": 18,
         "reason": null,
         "confirmed_at": null
       },
@@ -257,7 +185,17 @@
         "status": "open",
         "priority": 2,
         "blocked_by": [],
-        "age_days": 45,
+        "age_days": 63,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "funkalization-56w",
+        "title": "native .ddl/funkalization/ state lookup (ddl DDL-5e98.3.8)",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [],
+        "age_days": 1,
         "reason": null,
         "confirmed_at": null
       }
@@ -266,57 +204,57 @@
     "needs_retriage": [],
     "recent": [
       {
-        "sha": "c5dd82777ff0ed0da2191e93aacc8e736fc667b0",
-        "committed_at": "2026-11-27T20:36:26Z",
-        "subject": "sad: wire documentation gate into lefthook pre-commit and pre-push (funkalization-gyn)",
+        "sha": "10fc5a6ae7642dc17651813cc65034047b433284",
+        "committed_at": "2026-12-15T17:05:08Z",
+        "subject": "fix: evidence the swept closes blocking arming (DDL-yo1a)",
         "outcome": null
       },
       {
-        "sha": "0c05b800ec0dd1bef2399809e11e49fceb42094c",
-        "committed_at": "2026-11-27T20:36:14Z",
-        "subject": "kaya: publish the record — commit docs/public projection tree",
+        "sha": "6f1ce0f7780b056d5864f48875a221fa0709f260",
+        "committed_at": "2026-12-15T15:23:39Z",
+        "subject": "chore: bump ddl to 0.14.3 (npm-binding fix) + rust-cache shadow guard (DDL-5f0m)",
         "outcome": null
       },
       {
-        "sha": "1e901685aea80380d71f86e51a0820c1973a8302",
-        "committed_at": "2026-11-27T20:36:06Z",
-        "subject": "kaya: bootstrap research record — seed model, capture recipe (funkalization-034.1)",
+        "sha": "c500f1b81e44dbf6f69eb3eec649062f7a830807",
+        "committed_at": "2026-12-15T14:33:49Z",
+        "subject": "chore: declare the tool environment and convert CI to the lock (DDL-5f0m)",
         "outcome": null
       },
       {
-        "sha": "f3d26ebb1de3843bbf5aad286b19bbf69d6a1ef6",
-        "committed_at": "2026-11-25T17:15:56Z",
-        "subject": "beads: file kaya-adoption epic + 4-child chain (funkalization-034)",
+        "sha": "fc2771bffc918ca6ea17926bea26b9b130783529",
+        "committed_at": "2026-12-01T22:36:27Z",
+        "subject": "chore(record): capture scheduled snapshot",
         "outcome": null
       },
       {
-        "sha": "b2463ce88cc5252b73942df0ef140e4c57b0ebca",
-        "committed_at": "2026-11-18T21:12:09Z",
-        "subject": "chore: dogfood podras — managed block, curation scaffold, committed brief",
+        "sha": "a363f04c18e2fb994761975156507cee9094a3e4",
+        "committed_at": "2026-11-30T22:27:43Z",
+        "subject": "docs.yml: inline specs-copy + release-status steps (ddl conformance s2/s6), pin mdbook",
         "outcome": null
       }
     ],
     "health": {
       "status": "amber",
-      "basis": "human",
+      "basis": "signals",
       "signals": [
         {
           "kind": "orphan_commits",
-          "reason": "6 commits in the 14-day window link no tracker id or open work-item path: 0c05b800ec0dd1bef2399809e11e49fceb42094c (kaya: publish the record — commit docs/public projection tree); 58ed50c4127a5726ca15d3eda676189d62b59047 (docs: apply issue-review fixes to README/release tickets); 73abf5ee65716d4fe0516f7f88170c0271f00e67 (docs: file README front-door and release tickets); b2463ce88cc5252b73942df0ef140e4c57b0ebca (chore: dogfood podras — managed block, curation scaffold, committed brief); d4ccccbb5a8dbb275d9ee44b7a26c925a7ce8115 (docs: apply issue-review fixes to README/release tickets); ec136f844c67cd446dba6997f05290d3420b20cf (docs: apply issue-review fixes to README/release tickets)"
+          "reason": "4 commits in the 14-day window link no tracker id or open work-item path: 10fc5a6ae7642dc17651813cc65034047b433284 (fix: evidence the swept closes blocking arming (DDL-yo1a)); 6f1ce0f7780b056d5864f48875a221fa0709f260 (chore: bump ddl to 0.14.3 (npm-binding fix) + rust-cache shadow guard (DDL-5f0m)); c500f1b81e44dbf6f69eb3eec649062f7a830807 (chore: declare the tool environment and convert CI to the lock (DDL-5f0m)); fc2771bffc918ca6ea17926bea26b9b130783529 (chore(record): capture scheduled snapshot)"
         }
       ],
       "owner": "charly",
-      "reason": "5 orphan commits in the 14-day window link no tracker id; kaya adoption landing should tighten commit hygiene."
+      "reason": "orphan_commits: 4 commits in the 14-day window link no tracker id or open work-item path: 10fc5a6ae7642dc17651813cc65034047b433284 (fix: evidence the swept closes blocking arming (DDL-yo1a)); 6f1ce0f7780b056d5864f48875a221fa0709f260 (chore: bump ddl to 0.14.3 (npm-binding fix) + rust-cache shadow guard (DDL-5f0m)); c500f1b81e44dbf6f69eb3eec649062f7a830807 (chore: declare the tool environment and convert CI to the lock (DDL-5f0m)); fc2771bffc918ca6ea17926bea26b9b130783529 (chore(record): capture scheduled snapshot)"
     },
     "truncation": {
       "applied": true,
       "omitted_counts": {
-        "next": 1,
-        "recent": 27
+        "next": 2,
+        "recent": 43
       }
     },
-    "head_sha": "c5dd82777ff0ed0da2191e93aacc8e736fc667b0",
-    "source_hash": "c8dc4def06bd37c0cd22a13765435838743c77b4e48ac539d3b19021589b255e",
+    "head_sha": "10fc5a6ae7642dc17651813cc65034047b433284",
+    "source_hash": "269edfe1bfde4ebfc6db97fb08c7370197257efc576d36f63e131e07ddd1a401",
     "warnings": []
   },
   "warnings": [],

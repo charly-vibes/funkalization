@@ -33,3 +33,12 @@ Cargo.lock.bak
 # kaya record locals (regenerated; never tracked)
 .kaya/build-state.json
 .kaya/capture.lock
+
+# tool data dirs (managed by `ddl init --gates`)
+.testaruda/
+
+# ddl: tracked beads export negates the global ignore (DDL-9kz.2)
+!.beads/
+.beads/embeddeddolt/
+.dont/
+.vampiro/

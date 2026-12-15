@@ -1,0 +1,492 @@
+{
+  "ok": true,
+  "envelope_version": "0.1",
+  "schema_version": "repo-status.v1",
+  "generated_at": "2026-12-15T17:03:47.955898665+00:00",
+  "header": "Repo status record — produced by ddl (ddl status --refresh); the generated_at timestamp is the write stamp of this record, and this file (.ddl/status.json) is the single source of truth for repo status. Hand-written status documents are not authoritative.",
+  "data": {
+    "feeds": [
+      {
+        "name": "podras",
+        "observed_at": "2026-12-15T17:03:47.143680793+00:00",
+        "staleness": "fresh",
+        "payload": {
+          "cli_version": "0.5.0",
+          "data": {
+            "as_of": "2026-12-15",
+            "blocked": [
+              {
+                "age_days": 29,
+                "blocked_by": [
+                  "funkalization-0ur"
+                ],
+                "confirmed_at": null,
+                "id": "funkalization-v4i",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "Implement Hegel property tests for funkalization"
+              }
+            ],
+            "curation": {
+              "confirmed_at": "2026-11-27T00:00:00Z",
+              "updated_at": "2026-11-27T20:36:33.094425023Z"
+            },
+            "focus": [],
+            "generated_at": "2026-12-15T17:03:47.065982997Z",
+            "head_sha": "6f1ce0f7780b056d5864f48875a221fa0709f260",
+            "health": {
+              "basis": "signals",
+              "owner": "charly",
+              "reason": "orphan_commits: 3 commits in the 14-day window link no tracker id or open work-item path: 6f1ce0f7780b056d5864f48875a221fa0709f260 (chore: bump ddl to 0.14.3 (npm-binding fix) + rust-cache shadow guard (DDL-5f0m)); c500f1b81e44dbf6f69eb3eec649062f7a830807 (chore: declare the tool environment and convert CI to the lock (DDL-5f0m)); fc2771bffc918ca6ea17926bea26b9b130783529 (chore(record): capture scheduled snapshot)",
+              "signals": [
+                {
+                  "kind": "orphan_commits",
+                  "reason": "3 commits in the 14-day window link no tracker id or open work-item path: 6f1ce0f7780b056d5864f48875a221fa0709f260 (chore: bump ddl to 0.14.3 (npm-binding fix) + rust-cache shadow guard (DDL-5f0m)); c500f1b81e44dbf6f69eb3eec649062f7a830807 (chore: declare the tool environment and convert CI to the lock (DDL-5f0m)); fc2771bffc918ca6ea17926bea26b9b130783529 (chore(record): capture scheduled snapshot)"
+                }
+              ],
+              "status": "amber"
+            },
+            "in_flight": [
+              {
+                "age_days": 29,
+                "blocked_by": [],
+                "confirmed_at": null,
+                "id": "funkalization-0ur",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "Research: Hegel property-based testing plan (antithesis-research)"
+              },
+              {
+                "age_days": 29,
+                "blocked_by": [],
+                "confirmed_at": null,
+                "id": "funkalization-3d5",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "docs: apply README front-door standard v0.4 (§5.1)"
+              },
+              {
+                "age_days": 18,
+                "blocked_by": [],
+                "confirmed_at": null,
+                "id": "funkalization-62b",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "envelope+cli: adopt genesis::envelope and genesis::cli (own Error type stays)"
+              },
+              {
+                "age_days": 29,
+                "blocked_by": [
+                  "funkalization-0ur"
+                ],
+                "confirmed_at": null,
+                "id": "funkalization-v4i",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "Implement Hegel property tests for funkalization"
+              },
+              {
+                "age_days": 63,
+                "blocked_by": [],
+                "confirmed_at": null,
+                "id": "funkalization-4e2",
+                "priority": 2,
+                "reason": null,
+                "status": "open",
+                "title": "Measure workspace and visual-interface value against the current review workflow"
+              },
+              {
+                "age_days": 1,
+                "blocked_by": [],
+                "confirmed_at": null,
+                "id": "funkalization-56w",
+                "priority": 2,
+                "reason": null,
+                "status": "open",
+                "title": "native .ddl/funkalization/ state lookup (ddl DDL-5e98.3.8)"
+              },
+              {
+                "age_days": 29,
+                "blocked_by": [],
+                "confirmed_at": null,
+                "id": "funkalization-frc",
+                "priority": 2,
+                "reason": null,
+                "status": "open",
+                "title": "release: document §1 deviation until v0.1.0 (release workflow staged)"
+              },
+              {
+                "age_days": 18,
+                "blocked_by": [],
+                "confirmed_at": null,
+                "id": "funkalization-rjb",
+                "priority": 2,
+                "reason": null,
+                "status": "open",
+                "title": "feedback: adopt genesis::feedback (new feedback subcommand)"
+              }
+            ],
+            "needs_retriage": [],
+            "next": [
+              {
+                "age_days": 29,
+                "blocked_by": [],
+                "confirmed_at": null,
+                "id": "funkalization-0ur",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "Research: Hegel property-based testing plan (antithesis-research)"
+              },
+              {
+                "age_days": 29,
+                "blocked_by": [],
+                "confirmed_at": null,
+                "id": "funkalization-3d5",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "docs: apply README front-door standard v0.4 (§5.1)"
+              },
+              {
+                "age_days": 18,
+                "blocked_by": [],
+                "confirmed_at": null,
+                "id": "funkalization-62b",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "envelope+cli: adopt genesis::envelope and genesis::cli (own Error type stays)"
+              },
+              {
+                "age_days": 63,
+                "blocked_by": [],
+                "confirmed_at": null,
+                "id": "funkalization-4e2",
+                "priority": 2,
+                "reason": null,
+                "status": "open",
+                "title": "Measure workspace and visual-interface value against the current review workflow"
+              },
+              {
+                "age_days": 1,
+                "blocked_by": [],
+                "confirmed_at": null,
+                "id": "funkalization-56w",
+                "priority": 2,
+                "reason": null,
+                "status": "open",
+                "title": "native .ddl/funkalization/ state lookup (ddl DDL-5e98.3.8)"
+              }
+            ],
+            "parked": [],
+            "purpose_lite": "Visual semantic design workspace: typed proposals, guarded decisions, scoped evidence.",
+            "recent": [
+              {
+                "committed_at": "2026-12-15T15:23:39Z",
+                "outcome": null,
+                "sha": "6f1ce0f7780b056d5864f48875a221fa0709f260",
+                "subject": "chore: bump ddl to 0.14.3 (npm-binding fix) + rust-cache shadow guard (DDL-5f0m)"
+              },
+              {
+                "committed_at": "2026-12-15T14:33:49Z",
+                "outcome": null,
+                "sha": "c500f1b81e44dbf6f69eb3eec649062f7a830807",
+                "subject": "chore: declare the tool environment and convert CI to the lock (DDL-5f0m)"
+              },
+              {
+                "committed_at": "2026-12-01T22:36:27Z",
+                "outcome": null,
+                "sha": "fc2771bffc918ca6ea17926bea26b9b130783529",
+                "subject": "chore(record): capture scheduled snapshot"
+              },
+              {
+                "committed_at": "2026-11-30T22:27:43Z",
+                "outcome": null,
+                "sha": "a363f04c18e2fb994761975156507cee9094a3e4",
+                "subject": "docs.yml: inline specs-copy + release-status steps (ddl conformance s2/s6), pin mdbook"
+              },
+              {
+                "committed_at": "2026-11-30T22:06:08Z",
+                "outcome": null,
+                "sha": "eca5b88297db5de0abf91bca2297e57e0fd50f9b",
+                "subject": "record: regenerate architecture-design publication (ledger advanced without publish)"
+              }
+            ],
+            "schema_version": "brief.v1",
+            "source_hash": "090ce98e02486c107ad7d9cd5d49adbe086761ad3a0ac3953238180753abe1f5",
+            "sources": [
+              {
+                "detail": null,
+                "name": "beads",
+                "observed_at": "2026-12-15T16:59:02Z",
+                "staleness": "fresh",
+                "status": "present"
+              },
+              {
+                "detail": null,
+                "name": "git",
+                "observed_at": "2026-12-15T15:23:39Z",
+                "staleness": "fresh",
+                "status": "present"
+              },
+              {
+                "detail": null,
+                "name": "openspec",
+                "observed_at": "2026-10-16T20:16:23Z",
+                "staleness": "stale",
+                "status": "present"
+              },
+              {
+                "detail": null,
+                "name": "whisper",
+                "observed_at": "2026-10-16T19:55:10Z",
+                "staleness": "stale",
+                "status": "present"
+              },
+              {
+                "detail": null,
+                "name": "curation",
+                "observed_at": "2026-11-27T20:36:33.094425023Z",
+                "staleness": "stale",
+                "status": "present"
+              }
+            ],
+            "truncation": {
+              "applied": true,
+              "omitted_counts": {
+                "next": 2,
+                "recent": 42
+              }
+            },
+            "warnings": []
+          },
+          "envelope_kind": "ok",
+          "envelope_version": "0.1",
+          "hints": [],
+          "meta": {
+            "duration_ms": 0,
+            "request_id": null,
+            "tx": null
+          },
+          "ok": true,
+          "warnings": []
+        }
+      },
+      {
+        "name": "bd",
+        "observed_at": "2026-12-15T17:03:47.786991580+00:00",
+        "staleness": "fresh",
+        "payload": [
+          {
+            "comment_count": 0,
+            "created_at": "2026-11-27T16:55:05Z",
+            "created_by": "charly vibes",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "Source: openspec change add-fleet-adoption-plan in genesis (ticket genesis-svt, fleet lane of the Rule-of-5 fleet-adoption review). Acceptance bar and paths below.\nAdopt `genesis::envelope` + `genesis::cli` in funkalization; its own `Error` type stays as the domain error. Acceptance: error text moves from `code: message` to the envelope's error shape; Error type unchanged.",
+            "external_ref": "genesis-svt",
+            "id": "funkalization-62b",
+            "issue_type": "task",
+            "owner": "charly.vibes@proton.me",
+            "priority": 1,
+            "status": "open",
+            "title": "envelope+cli: adopt genesis::envelope and genesis::cli (own Error type stays)",
+            "updated_at": "2026-11-27T16:55:05Z"
+          },
+          {
+            "acceptance_criteria": "Hegel tests cover the approved properties; cargo test passes deterministically with tempdir isolation; existing tests unchanged; .hegel/ ignored; build/runtime recorded; any discovered bugs have separate tickets.",
+            "comment_count": 0,
+            "created_at": "2026-11-16T21:30:44Z",
+            "created_by": "charly vibes",
+            "dependencies": [
+              {
+                "created_at": "2026-11-16T21:30:44Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "funkalization-0ur",
+                "issue_id": "funkalization-v4i",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 1,
+            "dependent_count": 0,
+            "description": "Follow the research ticket's scratchbook. Add hegeltest = \"=0.52.7\" with features = [\"static-engine\"] as a dev-dependency; add .hegel/ to .gitignore. Implement the approved properties as Hegel tests, including one #[hegel::state_machine] over the typed Action enum. Keep the existing suite untouched; do not add proptest. If a property exposes a bug, file a separate bug ticket and mark the test #[ignore] with a comment referencing it, or fix it if the fix is small and in scope. Record cold/warm build time and runtime in the ticket notes.",
+            "id": "funkalization-v4i",
+            "issue_type": "feature",
+            "owner": "charly.vibes@proton.me",
+            "priority": 1,
+            "status": "open",
+            "title": "Implement Hegel property tests for funkalization",
+            "updated_at": "2026-11-16T21:30:44Z"
+          },
+          {
+            "acceptance_criteria": "Scratchbook artifacts exist with per-property evidence; each property has invariant, check mode, seam/generator plan, and predicted red/green; recommendation states whether/how to use Hegel here; no code changes.",
+            "comment_count": 0,
+            "created_at": "2026-11-16T21:30:43Z",
+            "created_by": "charly vibes",
+            "dependency_count": 0,
+            "dependent_count": 1,
+            "description": "Run the Antithesis research skill (antithesis-research) on this repo before any test code is written. Scope: the pure core in src/model.rs (reduce, evaluate, view/gate) and the ledger persistence layer.\n\nDeliverable: antithesis/scratchbook/{sut-analysis,existing-assertions,property-catalog,property-relationships}.md plus per-property evidence files, following the skill's format. For each candidate property record: exact invariant, check mode (pure fn / tempdir / subprocess), public API or test seam needed, generator sketch, and whether it is expected red or green today. Baseline candidates from the suite evaluation: (1) lifecycle transition soundness over the typed Action enum, (2) no-vacuous-PASS and minimal witness in evaluate, (3) append-only ledger + replay exactness, (4) view-gate agrees with reduce on proposed proposals.\n\nAlso decide: Hegel applicability, test file layout, state-machine shape for (1)/(3), and CI invocation (pinned hegeltest 0.52.7 with static-engine). Do not change production code or tests in this ticket. Suite context: reports/hegel-eval-2026-11-16/README.md in the charly superproject.",
+            "id": "funkalization-0ur",
+            "issue_type": "spike",
+            "notes": "Method: run the antithesis-research skill from https://github.com/antithesishq/antithesis-skills (read the skill before starting). Engine under evaluation: https://hegel.dev/ (crate hegeltest 0.52.7). Suite evaluation and property baseline: reports/hegel-eval-2026-11-16/README.md and antithesis/scratchbook/property-catalog.md in the charly superproject.",
+            "owner": "charly.vibes@proton.me",
+            "priority": 1,
+            "status": "open",
+            "title": "Research: Hegel property-based testing plan (antithesis-research)",
+            "updated_at": "2026-11-16T21:33:23Z"
+          },
+          {
+            "acceptance_criteria": "README contains `## When to use` (named alternative or explicit \"no sibling\"), `## Quick start` with an expected result, and a FAQ/troubleshooting link. `docs/src/faq.md` or `docs/src/troubleshooting.md` exists and is linked. `rg -n \"^## (When to use|Quick start|FAQ)\" README.md` exits 0; the repo link check exits 0; every documented command exists in `--help`; `just ci` stays green.",
+            "comment_count": 0,
+            "created_at": "2026-11-16T00:21:53Z",
+            "created_by": "charly vibes",
+            "dependencies": [
+              {
+                "created_at": "2026-11-16T11:32:38Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "funkalization-frc",
+                "issue_id": "funkalization-3d5",
+                "metadata": "{}",
+                "type": "related"
+              }
+            ],
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "Standard (authoritative, mandatory (ddl-managed)): https://github.com/charly-vibes/dulce-de-leche/blob/main/docs/standardization.md#51-readme-front-door-contract\n\nAudit (2026-11-15): 5/10. Broken design link and no decision guidance.\n\nRepo-specific gaps:\n- `funkalization/README.md:31` links `openspec/changes/add-persistent-tracer/design.md`; the actual path is `openspec/changes/archive/2026-10-16-add-persistent-tracer/design.md`.\n- No when-to-use vs `specodelic` (spec format/verification) or `wai` (session workflow).\n- No FAQ for tracer vs the proposed workspace, or the disabled source write-back.\n\nRequired changes:\n- [ ] Add `## When to use` with use bullets, 'use <sibling> instead' bullets, and the assumption the tool makes.\n- [ ] Make `## Quick start` install → first meaningful command → expected output.\n- [ ] Ensure `docs/src/faq.md` or `docs/src/troubleshooting.md` exists and link it from the README first screen (an inline README-only FAQ does not satisfy §5.1).\n- [ ] Move repository-development recipes (`just …`, build-from-source) to `## Development`.\n- [ ] Fix broken relative README links (if any).\n- [ ] Fix the archived design link.\n\n\n\nContext: fleet README audit 2026-11-15 (45 repos); umbrella epic `charly-o1j`.\n\n## Sibling alternatives\n`specodelic` for the spec format, `wai` for session reasoning, OpenSpec for change management.\n\n## Scope notes\nFAQ requirement: §5.1 requires `docs/src/faq.md` or `docs/src/troubleshooting.md`; an inline README-only FAQ does not close it.\n\n## Acceptance (Meter)\nREADME contains `## When to use` (named alternative or explicit \"no sibling\"), `## Quick start` with an expected result, and a FAQ/troubleshooting link. `docs/src/faq.md` or `docs/src/troubleshooting.md` exists and is linked. `rg -n \"^## (When to use|Quick start|FAQ)\" README.md` exits 0; the repo link check exits 0; every documented command exists in `--help`; `just ci` stays green.\n\n## Anti-goals\nAnti-goals: do not change tool behavior; do not invent commands, flags, or features; do not delete or weaken existing docs or gates; do not rewrite unrelated sections; do not claim unavailable functionality. Do not replace the required docs FAQ/troubleshooting page with an inline README-only FAQ.\n\n## Coordination\nCoordination: funkalization-frc and funkalization-3d5 both edit README/status; schedule together.",
+            "design": "Anti-goals: do not change tool behavior; do not invent commands, flags, or features; do not delete or weaken existing docs or gates; do not rewrite unrelated sections; do not claim unavailable functionality. Do not replace the required docs FAQ/troubleshooting page with an inline README-only FAQ.",
+            "id": "funkalization-3d5",
+            "issue_type": "task",
+            "labels": [
+              "complexity:m",
+              "design",
+              "docs",
+              "readme",
+              "standard"
+            ],
+            "metadata": {
+              "base_commit": "73abf5ee65716d4fe0516f7f88170c0271f00e67",
+              "files": [
+                "README.md",
+                "docs/src/getting-started.md",
+                "docs/src/faq.md"
+              ]
+            },
+            "owner": "charly.vibes@proton.me",
+            "priority": 1,
+            "status": "open",
+            "title": "docs: apply README front-door standard v0.4 (§5.1)",
+            "updated_at": "2026-11-16T11:52:52Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-12-14T15:46:17Z",
+            "created_by": "charly vibes",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "Native `.ddl/<tool>/` state lookup, upstream of dulce-de-leche ticket DDL-5e98.3.8 (epic DDL-5e98 \"dulce-de-leche\").\n\n## Lookup contract\nIn this tool's genesis-based config resolution, add one lookup step, in order:\n1. `FUNKALIZATION_DIR` environment variable (explicit override);\n2. `.ddl/<tool>/` (the new relocated location);\n3. legacy location — still honoured, but emit a warning when used.\n\n## Background\nThe ddl fleet relocation (dulce-de-leche epic DDL-5e98, change `relocate-tool-state-into-dot-ddl`, decision D1) moves each owned tool's state files from its legacy root directory into `.ddl/<tool>/`, committed as real tracked files. After relocation this tool must find its state at the new path natively — no symlinks and no ddl-mediated `--dir` flags (agents and hooks invoke the tool directly).\n\nThis tool ships native lookup; its release then raises the relocation floor in ddl's tool registry (`MANAGED_TOOLS`), which lets repositories relocate this tool's state.\n",
+            "id": "funkalization-56w",
+            "issue_type": "task",
+            "labels": [
+              "ddl-5e98",
+              "upstream"
+            ],
+            "owner": "charly.vibes@proton.me",
+            "priority": 2,
+            "status": "open",
+            "title": "native .ddl/funkalization/ state lookup (ddl DDL-5e98.3.8)",
+            "updated_at": "2026-12-14T15:46:17Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-11-27T16:55:06Z",
+            "created_by": "charly vibes",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "Source: openspec change add-fleet-adoption-plan in genesis (ticket genesis-svt, fleet lane of the Rule-of-5 fleet-adoption review). Acceptance bar and paths below.\nAdopt `genesis::feedback`. Acceptance: additive — a new `feedback` subcommand; no existing behavior changes.",
+            "external_ref": "genesis-svt",
+            "id": "funkalization-rjb",
+            "issue_type": "task",
+            "owner": "charly.vibes@proton.me",
+            "priority": 2,
+            "status": "open",
+            "title": "feedback: adopt genesis::feedback (new feedback subcommand)",
+            "updated_at": "2026-11-27T16:55:06Z"
+          },
+          {
+            "acceptance_criteria": "`docs/src/status.md` records the §1 deviation and the supported install path; `gh release view <next v* tag> --json assets` matches the documented asset set; the README install section matches.",
+            "comment_count": 0,
+            "created_at": "2026-11-16T00:21:54Z",
+            "created_by": "charly vibes",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "Standard (authoritative): https://github.com/charly-vibes/dulce-de-leche/blob/main/docs/standardization.md#1-ci-standard\n\nGap (audited 2026-11-15): `.github/workflows/release.yml` exists, but no GitHub release has been published; install docs say \"not yet published\".\n\nDecision: this ticket records the §1 deviation until v0.1.0 is ready. Do not publish a premature tag.\n\nRequired:\n- [ ] Record in `docs/src/status.md` that no release is published yet, the v0.1.0 readiness gate, and the target date.\n- [ ] Keep the staged `release.yml`; verify it builds the five targets in CI.\n- [ ] Make the README install section say \"not yet published\" and point to build-from-source.\n\n## Acceptance (Meter)\n `docs/src/status.md` records the deviation and the v0.1.0 gate; `gh release list -R charly-vibes/funkalization` stays empty until the gate passes; README install matches.\n\n## Anti-goals\n do not publish a release to close this ticket; do not claim an install path that does not exist.\n\nCoordination: funkalization-frc and funkalization-3d5 both edit README/status; schedule together.",
+            "design": "Anti-goals: do not change tool behavior; do not invent commands, flags, or features; do not delete or weaken existing docs or gates; do not rewrite unrelated sections; do not claim unavailable functionality. Do not replace the required docs FAQ/troubleshooting page with an inline README-only FAQ.",
+            "id": "funkalization-frc",
+            "issue_type": "task",
+            "labels": [
+              "afk",
+              "complexity:s",
+              "release",
+              "standard"
+            ],
+            "metadata": {
+              "base_commit": "73abf5ee65716d4fe0516f7f88170c0271f00e67",
+              "files": [
+                ".github/workflows/release.yml",
+                "README.md",
+                "docs/src/status.md"
+              ]
+            },
+            "owner": "charly.vibes@proton.me",
+            "priority": 2,
+            "status": "open",
+            "title": "release: document §1 deviation until v0.1.0 (release workflow staged)",
+            "updated_at": "2026-11-16T12:01:43Z"
+          },
+          {
+            "assignee": "charly vibes",
+            "comment_count": 0,
+            "created_at": "2026-10-13T19:15:39Z",
+            "created_by": "charly vibes",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "Findings F09 in openspec/reviews/2026-10-13-design-evaluation.md. Identify pilot maintainers and compare seeded review tasks against existing OpenSpec/text workflows. Agree adoption and usability criteria before testing; measure total modeling/review effort, missed defects, false alarms, and bounded-evidence comprehension. Evaluate interactive diagrams separately.",
+            "id": "funkalization-4e2",
+            "issue_type": "task",
+            "notes": "Protocol prepared in openspec/experiments/review-value.md. User volunteered as first pilot reviewer; formative walkthrough questions sent. No substantive answers/timing received. Current artifact: target/tracer-2026-10-16/view.html. Keep open for actual human evidence and later matched comparative trial; no synthetic usability/value claim.\n2026-11-16 materials prepared (orchestrated, TDD-analogue + Rule-of-5): openspec/experiments/trial/ — root protocol (TEXT/WORKSPACE vocabulary, 4-task balanced rotation, record template with review_seconds/authoring_seconds/false_alarms, scoring incl. class-covering unsafe-acceptance and evidence_scope definitions, known v1 workspace-leakage limitation) + 4 matched class pairs with frozen answer keys. Every key verdict/refusal code reproduced against target/debug/funkalization in /tmp; question blocks byte-identical per class; four workspace cards unique after normalization; all fenced JSON decodes. Measurement remains BLOCKED on human evidence: no participant data, no timings, no walkthrough answers. Do not assert value/time-saving until data exists.",
+            "owner": "charly.vibes@proton.me",
+            "priority": 2,
+            "started_at": "2026-10-13T19:19:20Z",
+            "status": "open",
+            "title": "Measure workspace and visual-interface value against the current review workflow",
+            "updated_at": "2026-11-16T01:28:01Z"
+          }
+        ]
+      },
+      {
+        "name": "git",
+        "observed_at": "2026-12-15T17:03:47.795027008+00:00",
+        "staleness": "fresh",
+        "payload": {
+          "ahead": null,
+          "behind": null,
+          "branch": "feat/ddl-yo1a-arming",
+          "dirty_files": 24,
+          "upstream_detail": "no upstream configured for this branch"
+        }
+      },
+      {
+        "name": "openspec",
+        "status": "unavailable",
+        "detail": "no active changes"
+      }
+    ]
+  }
+}
