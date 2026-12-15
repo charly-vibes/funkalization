@@ -1,0 +1,7 @@
+# ddl repo config (funks gates wiring; see `ddl init --gates`).
+# DDL-yo1a: `ah` (espectacular) is not deployed in this repo — no
+# .espectacular/config.toml, so `ah check` can never pass. Opt the
+# ddl-managed gate entries out until a dedicated adoption batch lands
+# (precedent: dont's espectacular-223, deployed via `ah init`).
+[gates]
+ah_check = ""
